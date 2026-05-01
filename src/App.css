@@ -1,0 +1,26 @@
+.app {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 48px 0 56px;
+  text-align: center;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #0f172a;
+}
+
+.app-subtitle {
+  margin: 10px 0 28px;
+  color: #64748b;
+  font-size: 0.98rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  align-items: start;
+  justify-items: center;
+}
